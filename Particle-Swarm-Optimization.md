@@ -30,5 +30,5 @@ Once a particle reaches the desired position as marked in the beginning the PSO 
 **JFree chart:**
 	I plot the JFree chart of Epoch (The number of iterations ) vs PBest value( local best of particle at that time) to derive the results.
 
-
+![PSO_Chart]([[images/PSO_chart.png]])
 

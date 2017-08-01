@@ -17,6 +17,15 @@ Once a particle reaches the desired position as marked in the beginning the PSO 
 * We initialize the particle with an ArrayList of characters. We compare the characters to our desired output and make the minimum updates to the characters so that we get the desired output.
 * We use Liechtenstein Distance as a function to compute the distance between two strings (desired and actual) to figure out the perfect solution.
 
+**PSO Parameters:**
+1.	Target – Desired ArrayList of characters in the same order.
+2.	Char Set- Input ArrayList consisting of Alphabets in English
+3.	Epochs- Iterations that help determine the value at which a particle of PSO arrived at solution.
+4.	Swarm Size- Maximum Number of Particles involved in the process
+5.	Velocity Minimum – Minimum Velocity at which a particle travels in our space towards the output
+6.	Velocity Maximum- Maximum Velocity at which the particle can travel towards the target
+7.	Minimum Length – Least number of characters from Char set considered for a particle operation
+8.	Maximum Length – Maximum number of characters from Char set that can be used by particle during the process.
 
 
 

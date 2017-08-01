@@ -27,5 +27,8 @@ Once a particle reaches the desired position as marked in the beginning the PSO 
 7.	Minimum Length – Least number of characters from Char set considered for a particle operation
 8.	Maximum Length – Maximum number of characters from Char set that can be used by particle during the process.
 
+**JFree chart:**
+	I plot the JFree chart of Epoch (The number of iterations ) vs PBest value( local best of particle at that time) to derive the results.
+
 
 

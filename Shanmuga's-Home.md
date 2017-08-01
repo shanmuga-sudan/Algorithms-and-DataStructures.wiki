@@ -2,6 +2,8 @@
 
 1. **Algorithms & Data Structures - Particle Swarm Optimization**
 ***
-**Objective:** To create a model that would aid in Pattern Classification of Hyper Text Documents generally used in [Support Vector Machines](https://en.wikipedia.org/wiki/Support_vector_machine#Applications)
+**Objective:** To devise a supervised Learning Model that would aid in Pattern Classifications and Hyper Text Documents Classification generally used as [Support Vector Machines](https://en.wikipedia.org/wiki/Support_vector_machine#Applications)
+
+
 
 

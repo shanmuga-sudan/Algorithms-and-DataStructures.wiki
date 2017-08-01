@@ -10,6 +10,10 @@ We create a swarm of particles each representing a ArrayList of Characters in ou
 2.	Initiate PSO:
 We start our algorithm with every object located at different positions at start time. As the time progresses, we update the position of particle by updating the velocity of each particle.
 		Velocity of each particle is updated by identifying the global best location, current location of the particle. 
+**Working:**
+	* We initialize the particle with an ArrayList of characters. We compare the characters to our desired output and make the minimum updates to the characters so that we get the desired output.  
+* 	We use Liechtenstein Distance as a function to compute the distance between two strings (desired and actual) to figure out the perfect solution.
+
 3.	Terminate PSO:
 Once a particle reaches the desired position as marked in the beginning the PSO algorithm is terminated. In our case, we utilize the pattern target as the desired output.
 

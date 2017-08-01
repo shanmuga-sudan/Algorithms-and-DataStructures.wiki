@@ -32,3 +32,4 @@ Once a particle reaches the desired position as marked in the beginning the PSO 
 
 ![PSO Chart](https://user-images.githubusercontent.com/22867853/28842026-176a9384-76ca-11e7-885c-222e5afa786d.png)
 
+![PSO Sample Output](https://user-images.githubusercontent.com/22867853/28842042-285e31f0-76ca-11e7-9e52-9a84dfd3ceec.png)

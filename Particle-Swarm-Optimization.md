@@ -14,7 +14,7 @@ We start our algorithm with every object located at different positions at start
 Once a particle reaches the desired position as marked in the beginning the PSO algorithm is terminated. In our case, we utilize the pattern target as the desired output.
 **Working:**
 	* We initialize the particle with an ArrayList of characters. We compare the characters to our desired output and make the minimum updates to the characters so that we get the desired output.  
-* 	We use Liechtenstein Distance as a function to compute the distance between two strings (desired and actual) to figure out the perfect solution.
+        * We use Liechtenstein Distance as a function to compute the distance between two strings (desired and actual) to figure out the perfect solution.
 
 
 

@@ -1,0 +1,31 @@
+**Objective:**
+
+To create a Memory pool using Arrays and Linked List and manage allocation of memory for incoming requests. The blocks are assumed to of power of 2 and each index in the array correspond to the actual size of memory block upon which the linked list is made of. 
+
+**Approach:**
+
+Steps Performed to create and allocate memory blocks:
+1.	Created a node class through which the memory pool is created.
+2.	Created an array of linked list to create a memory pool.
+3.	Created a method to get the memory block from the pool.
+4.	Methods to split or merge memory blocks if the requested block is not present at the particular index.
+5.	Created the final linked list of requested blocks.
+6.	Calculated the number of failed requests for the run of 1000 block requests.
+7.	And performed empirical analysis.
+
+**Code Description:**
+1.	LinkedList class
+a.	Contains an inner class as node, which contains the data and next pointer.
+b.	Contains a method to insert new node in ascending order (Insertion Sort).
+c.	Contains a method to delete a node. 
+2.	MemoryPool class
+a.	Contains Pool as an array of linkedlist, which works as a memory pool.
+b.	createMemoryPool() method to create a memory pool.
+c.	printMemoryPool() method to print the memory pool.
+d.	getBlock() method to fetch the block from the memory pool and if require then split.
+e.	getBlocksMovingUpwards() method to merge the memory block.
+f.	newStartBlock contains the requested blocks.
+
+
+
+

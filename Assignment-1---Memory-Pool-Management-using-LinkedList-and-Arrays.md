@@ -26,6 +26,14 @@ d.	getBlock() method to fetch the block from the memory pool and if require then
 e.	getBlocksMovingUpwards() method to merge the memory block.
 f.	newStartBlock contains the requested blocks.
 
+**Empirical Analysis:**
+|Input | Duration (in Milliseconds)|
+------------------------------------
+|200   |              11           |
+|400   |              17           |
+|600   |              19           |
+|800   |              20           |
+|1000  |              21           |
 
 
 

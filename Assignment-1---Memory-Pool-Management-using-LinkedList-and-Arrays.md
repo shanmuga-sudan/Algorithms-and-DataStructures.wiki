@@ -52,6 +52,25 @@ f.	newStartBlock contains the requested blocks.
 |10 |	512 |	50  |
 |11 |	1024 |	50  |
 
+**Graphical representation of time-complexity:**
+
+![Graphical chart](https://user-images.githubusercontent.com/22867853/28873898-7f425418-775d-11e7-86c2-f8fb240ca364.png)
+
+**Data Analysis: Using Logarithmic scale:**
+
+Log(T(N)) = b log(N)+c  
+
+Where T(N) = time required to process the input  
+	N     = number of inputs
+We tested the results against standard formula and here are the values.  
+When N=200, b= 0.63  
+When N=400, b=0.45  
+When N=600, b=0.27  
+We consider b=0.45 and the value of c happens to be c=0.02.  
+When used the formula stated above,  
+The T(N) = 10.95 milliseconds, whereas the actual result is 11 milliseconds.  
+
+**Output screenshots:**
 
 
 

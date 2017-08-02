@@ -29,7 +29,7 @@ f.	newStartBlock contains the requested blocks.
 **Empirical Analysis:**
 
 | Input         | Duration (in Milliseconds) |
-| ------------- | ------------- |
+| :---: | :---:|
 |200 |	11 |
 |400 |	17 |
 |600 |	19 |

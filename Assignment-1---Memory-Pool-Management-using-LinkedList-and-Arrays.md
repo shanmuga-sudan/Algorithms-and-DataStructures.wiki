@@ -36,6 +36,23 @@ f.	newStartBlock contains the requested blocks.
 |800 |	20 |
 |1000 |	21 |
 
+**Considered the initial Memory Pool:**
+
+|S.no |	Memory in KBs |Number of Blocks |
+| :---: | :---: | :---:|
+|1 |	1 |	100 |
+|2 |	2 |	50  |
+|3 |	4 |	50  |
+|4 |	8 |	50  |
+|5 |	16 |	50  |
+|6 |	32 |	50  |
+|7 |	64 |	50  |
+|8 |	128 |	50  |
+|9 |	256 |	50  |
+|10 |	512 |	50  |
+|11 |	1024 |	50  |
+
+
 
 
 

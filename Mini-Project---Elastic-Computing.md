@@ -96,3 +96,11 @@ Sorting is a key strategy used here and is carried out by another method.
 * **`Exception:`**  
 1.	 Resource Exhausted Exception – thrown when the machine pool runs short of created machines and dispatcher cannot process any more incoming requests.  
 
+* **`Flow Chart:`**
+![Flow chart](https://user-images.githubusercontent.com/22867853/28891768-9fe9ec44-7799-11e7-9758-838d895b7ae1.png)
+
+* **`sample code:`**
+![Sample code](https://user-images.githubusercontent.com/22867853/28890132-22f47fba-7794-11e7-86f3-81872fdf1278.png)
+
+* **`sample output:`**
+![Sample output](https://user-images.githubusercontent.com/22867853/28890084-f7820370-7793-11e7-8b94-bf1d54c834a3.png)

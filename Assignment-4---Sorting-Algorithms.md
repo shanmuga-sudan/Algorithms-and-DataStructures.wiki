@@ -24,7 +24,6 @@ profiling-sorting-algorithms-against-partially-sorted-data(http://stackoverflow.
 4.	Selection Sort  
 5.	Heap Sort  
 6.	Intro Sort (a hybrid sorting algorithm for efficient sorting)  
-* 
 * **Intro Sort:**
 Intro sort is a hybrid sorting algorithm that combines heap sort and quick sort. I have done a detailed analysis on sorting algorithms and came across the below links which were really helpful.
 Introsort- wikisource(https://en.wikipedia.org/wiki/Introsort)  
@@ -458,7 +457,15 @@ I spreadsheet provides the runtime analysis of all the sorting algorithms consid
 |	990000	|	24	|	28	|	14	|
 |	1000000	|	31	|	29	|	18	|
 
-**Graphical representation of time-complexity:**
+**Graphical representation of time-complexity:**  
+
+![Quick Sort Graph](https://user-images.githubusercontent.com/22867853/28880339-bfb86112-7772-11e7-8ad4-0aeb915e38de.png)
+
+![Heap Sort Graph](https://user-images.githubusercontent.com/22867853/28880364-d0f8366e-7772-11e7-9a32-7b48ed2032a6.png)
+
+![Merge Sort Graph](https://user-images.githubusercontent.com/22867853/28880407-ee78f4ee-7772-11e7-9732-eaac50df46cb.png)
+
+![Intro Sort Graph](https://user-images.githubusercontent.com/22867853/28880438-09684534-7773-11e7-9ab3-ea56543c2d7e.png)  
 
 
 

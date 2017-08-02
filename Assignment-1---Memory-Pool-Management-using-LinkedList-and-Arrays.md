@@ -72,6 +72,8 @@ The T(N) = 10.95 milliseconds, whereas the actual result is 11 milliseconds.
 
 **Output screenshots:**
 
+![Output Screenshot 1](https://user-images.githubusercontent.com/22867853/28874084-4f521562-775e-11e7-9c85-85b66b051714.png)  
+
 
 
 
